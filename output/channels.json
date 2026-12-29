@@ -1,8 +1,8 @@
 {
   "source": "https://www.jagobd.com",
-  "total_channels": 152,
+  "total_channels": 150,
   "with_stream": 1,
-  "updated_at": "2026-12-29 16:35:40 UTC",
+  "updated_at": "2026-12-29 22:27:17 UTC",
   "channels": [
     {
       "name": "Ajker Patrika",
@@ -191,21 +191,6 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=atnislamictv&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
-      "name": "ATN MusicLive TV",
-      "page_url": "https://www.jagobd.com/atnmusic",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic-155x158.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=atnmusic&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
@@ -1688,21 +1673,6 @@
     },
     {
       "name": "Music Bangla",
-      "page_url": "https://www.jagobd.com/musicbanglabd",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-152x170.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
-      "name": "Music Bangla",
       "page_url": "https://www.jagobd.com/musicbangla",
       "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/mb-170x170.webp",
       "categories": [
@@ -1711,6 +1681,21 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla26&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "Music Bangla",
+      "page_url": "https://www.jagobd.com/musicbanglabd",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-152x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
@@ -1967,21 +1952,6 @@
       ]
     },
     {
-      "name": "RTV Music",
-      "page_url": "https://www.jagobd.com/rtvmusic",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvmusic-155x158.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=rtvmusic&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
       "name": "RTVLive TV",
       "page_url": "https://www.jagobd.com/rtv",
       "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd-155x158.webp",
@@ -2132,7 +2102,7 @@
       "debug": []
     },
     {
-      "name": "Star News",
+      "name": "Star NewsLive TV",
       "page_url": "https://www.jagobd.com/starnews",
       "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/images-170x170.webp",
       "categories": [
